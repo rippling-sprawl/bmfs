@@ -1,5 +1,4 @@
 (function () {
-  const IMG_BASE = "https://assets-01.nugscdn.net/livedownloads";
   const NUGS_BASE = "https://www.nugs.net";
   const STORAGE_PREFIX = "nugs:setlist:";
 
@@ -26,7 +25,8 @@
   function buildImgUrl(show) {
     const path = show.img && show.img.url ? show.img.url : "";
     if (!path) return "";
-    return IMG_BASE + (path.startsWith("/") ? path : "/" + path) + "?w=300";
+    const basename = path.split("/").pop();
+    return `images/shows/${basename}`;
   }
 
   function buildNugsUrl(show) {
