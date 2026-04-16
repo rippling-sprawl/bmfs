@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Billy Strings — Shows</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Billy Strings — Shows</h1>
+
+    <div class="filters">
+      <label>Year
+        <select id="filter-year"><option value="">All</option></select>
+      </label>
+      <label>Venue
+        <select id="filter-venue"><option value="">All</option></select>
+      </label>
+      <label>State
+        <select id="filter-state"><option value="">All</option></select>
+      </label>
+      <span class="result-count" id="result-count"></span>
+    </div>
+
+    <div class="table-wrap">
+      <table id="shows-table">
+        <thead>
+          <tr>
+            <th></th>
+            <th>Date</th>
+            <th>Venue</th>
+            <th>City</th>
+            <th>State</th>
+            <th>Songs</th>
+            <th>Nugs</th>
+          </tr>
+        </thead>
+        <tbody id="shows-body">
+          <tr><td colspan="7" class="loading">Loading…</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="index.js"></script>
+</body>
+</html>
